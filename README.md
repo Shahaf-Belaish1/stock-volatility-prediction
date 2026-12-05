@@ -324,3 +324,19 @@ Developed as a final project for the Technion Data Science course.
 ## Disclaimer
 
 This project was developed for academic and educational purposes. Historical backtesting results do not guarantee future performance. The project does not constitute financial or investment advice.
+
+## AI Assistance
+
+ChatGPT was used as an AI-assisted development and
+learning tool throughout this project.
+
+Its use included:
+
+- Clarifying machine learning and financial concepts.
+- Assisting with code development and debugging.
+- Reviewing methodology and data leakage risks.
+- Supporting result interpretation and documentation.
+
+The authors are responsible for reviewing the code,
+validating the results, understanding the methodology,
+and explaining the project's implementation and conclusions.
