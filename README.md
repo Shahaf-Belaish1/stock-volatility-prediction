@@ -248,6 +248,7 @@ stock-volatility-prediction/
 │   ├── features.py
 │   └── evaluation.py
 ├── Stock_Volatility_Project_Report.pdf
+├── Stock_Volatility_Final_Presentation.pptx
 ├── .gitignore
 ├── README.md
 └── requirements.txt
