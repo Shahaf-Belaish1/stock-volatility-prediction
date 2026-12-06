@@ -247,7 +247,7 @@ stock-volatility-prediction/
 │   ├── __init__.py
 │   ├── features.py
 │   └── evaluation.py
-├── Stock_Volatility_Project_Report.docx
+├── Stock_Volatility_Project_Report.pdf
 ├── .gitignore
 ├── README.md
 └── requirements.txt
