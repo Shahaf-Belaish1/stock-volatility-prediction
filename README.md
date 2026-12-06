@@ -243,10 +243,30 @@ stock-volatility-prediction/
 │   └── portfolio_wealth_comparison.png
 ├── notebooks/
 │   └── stock_volatility_ml.ipynb
+├── src/
+│   ├── __init__.py
+│   ├── features.py
+│   └── evaluation.py
+├── Stock_Volatility_Project_Report.docx
 ├── .gitignore
 ├── README.md
 └── requirements.txt
 ```
+
+### Source Code Modules
+
+Reusable project logic is organized into Python modules
+under the `src/` directory:
+
+- `features.py` — Historical volatility feature engineering
+  using the custom `StockFeatureEngineer` transformer.
+- `evaluation.py` — Reusable regression evaluation function
+  for calculating MAE, RMSE, and R².
+- `__init__.py` — Initializes the `src` Python package.
+
+This modular structure improves code readability,
+maintainability, and reusability while reducing duplication
+within the main notebook.
 
 ## Installation and Reproduction
 
